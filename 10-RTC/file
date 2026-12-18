@@ -1,0 +1,8 @@
+Concept	             Easy meaning
+io->	             Poora Socket.IO server
+socket->	         Ek connected client ka connection
+emit()->	         Event bhejna / fire karna
+on()-> 	             Event ko listen karna
+io.emit()->	         Sabhi connected users ko event bhejna, sender bhi included
+socket.emit()->	     Sirf us particular client ko event bhejna
+socket.broadcast.emit()->	Sender ko chhodkar baaki sabhi connected users ko event bhejna
