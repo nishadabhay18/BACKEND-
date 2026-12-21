@@ -1,6 +1,7 @@
 import { Server } from "socket.io";
 
 export default function intializeSocket(httpServer) {
+    
     const io = new Server(httpServer) // io-> whole server 
 
     io.on('connection', (socket) => {
