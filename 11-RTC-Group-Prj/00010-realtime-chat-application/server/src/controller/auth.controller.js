@@ -30,7 +30,7 @@ function toPublicUser(user) {
 
 async function startSession(res, user, expectedToken = undefined) {
   const tokens = issueTokens(user);
-  const updatedUser = await updateRefreshToken(
+  const updatedUser = await updateRefreshToken( 
     String(user._id),
     tokens.refreshToken,
     expectedToken,
