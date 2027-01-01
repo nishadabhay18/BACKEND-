@@ -36,7 +36,7 @@ router.get('/google/callback',
         if (isUserExists) {
             const token = jwt.sign({ id: isUserExists._id }, process.env.JWT_SECRET, { expiresIn: '1h' })
             return res.status(200).json({ token })
-        }
+        } 
 
         // Handle Register
         const newUser = await userModel.create({
